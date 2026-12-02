@@ -1,0 +1,1 @@
+import{j as a}from"./index-BXwb3Mxp.js";import{m as o}from"./proxy-C37n7PEx.js";function s({children:i,className:t=""}){return a.jsx(o.div,{initial:{opacity:0,y:10},animate:{opacity:1,y:0},transition:{duration:.3,ease:"easeOut"},className:t,children:i})}export{s as P};

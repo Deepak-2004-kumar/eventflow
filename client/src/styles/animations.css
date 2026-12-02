@@ -1,0 +1,120 @@
+/* EventFlow Custom Aurora, Particle, Grid & Scanner Keyframes */
+
+@keyframes auroraDriftA {
+  0% {
+    transform: translate3d(-6%, -4%, 0) scale(1) rotate(0deg);
+  }
+  50% {
+    transform: translate3d(8%, 6%, 0) scale(1.12) rotate(12deg);
+  }
+  100% {
+    transform: translate3d(-6%, -4%, 0) scale(1) rotate(0deg);
+  }
+}
+
+@keyframes auroraDriftB {
+  0% {
+    transform: translate3d(6%, 5%, 0) scale(1.06) rotate(0deg);
+  }
+  50% {
+    transform: translate3d(-8%, -6%, 0) scale(0.96) rotate(-14deg);
+  }
+  100% {
+    transform: translate3d(6%, 5%, 0) scale(1.06) rotate(0deg);
+  }
+}
+
+@keyframes orbFloatSlow {
+  0%,
+  100% {
+    transform: translate3d(0, 0, 0);
+  }
+  33% {
+    transform: translate3d(22px, -28px, 0);
+  }
+  66% {
+    transform: translate3d(-18px, 18px, 0);
+  }
+}
+
+@keyframes particleDrift {
+  0%,
+  100% {
+    transform: translate3d(0, 0, 0);
+    opacity: 0.25;
+  }
+  50% {
+    transform: translate3d(12px, -24px, 0);
+    opacity: 0.85;
+  }
+}
+
+@keyframes scanLaser {
+  0% {
+    top: 8%;
+    opacity: 0.4;
+  }
+  50% {
+    top: 88%;
+    opacity: 1;
+  }
+  100% {
+    top: 8%;
+    opacity: 0.4;
+  }
+}
+
+@keyframes spinSlow {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.animate-aurora-a {
+  animation: auroraDriftA 18s ease-in-out infinite;
+  will-change: transform;
+}
+
+.animate-aurora-b {
+  animation: auroraDriftB 22s ease-in-out infinite;
+  will-change: transform;
+}
+
+.animate-orb-slow {
+  animation: orbFloatSlow 16s ease-in-out infinite;
+  will-change: transform;
+}
+
+.animate-particle {
+  animation: particleDrift var(--particle-duration, 9s) ease-in-out infinite;
+  will-change: transform, opacity;
+}
+
+.animate-scan-laser {
+  animation: scanLaser 2.4s ease-in-out infinite;
+}
+
+.animate-spin-slow {
+  animation: spinSlow 28s linear infinite;
+}
+
+.bg-cyber-grid {
+  background-image:
+    linear-gradient(to right, rgba(148, 163, 184, 0.1) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(148, 163, 184, 0.1) 1px, transparent 1px);
+  background-size: 48px 48px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-aurora-a,
+  .animate-aurora-b,
+  .animate-orb-slow,
+  .animate-particle,
+  .animate-scan-laser,
+  .animate-spin-slow {
+    animation: none !important;
+  }
+}

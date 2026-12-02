@@ -1,0 +1,1 @@
+import{j as s,$ as r,a0 as o}from"./index-BXwb3Mxp.js";function n({status:e,className:t=""}){const a=r[e]||"bg-slate-100 text-slate-700 border border-slate-200";return s.jsx("span",{className:`badge ${a} ${t}`,children:o(e)})}export{n as S};

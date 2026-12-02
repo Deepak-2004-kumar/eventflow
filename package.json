@@ -1,0 +1,17 @@
+{
+  "name": "eventflow-monorepo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "EventFlow - Advanced Full-Stack Event Management & Tracking Platform",
+  "scripts": {
+    "dev": "node dev.mjs",
+    "dev:server": "npm --prefix server run dev",
+    "dev:client": "npm --prefix client run dev",
+    "build": "npm --prefix client run build",
+    "test": "npm --prefix server test && npm --prefix client test",
+    "test:server": "npm --prefix server test",
+    "test:client": "npm --prefix client test",
+    "db:migrate": "npm --prefix server run db:migrate",
+    "db:seed": "npm --prefix server run db:seed"
+  }
+}

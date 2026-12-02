@@ -1,0 +1,1 @@
+import{j as r}from"./index-BXwb3Mxp.js";import{m as e}from"./proxy-C37n7PEx.js";function p({children:t,delay:i=0,offset:n=8,duration:a=5.5,className:o=""}){return r.jsx(e.div,{animate:{y:[0,-n,0]},transition:{duration:a,delay:i,repeat:1/0,ease:"easeInOut"},className:o,children:t})}export{p as F};

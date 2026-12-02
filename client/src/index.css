@@ -1,0 +1,170 @@
+@import './styles/animations.css';
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: #F8FAFC;
+    color: #0F172A;
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: 'Manrope', 'Inter', system-ui, sans-serif;
+    letter-spacing: -0.025em;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply inline-flex items-center justify-center gap-2 rounded-[14px] bg-gradient-to-r from-[#6366F1] to-[#8B5CF6] px-5 py-2.5 text-sm font-semibold text-white shadow-sm transition-all duration-200 hover:-translate-y-0.5 hover:shadow-glow focus:outline-none focus:ring-2 focus:ring-[#6366F1] focus:ring-offset-2 active:translate-y-0 disabled:opacity-50 disabled:pointer-events-none;
+  }
+
+  .btn-secondary {
+    @apply inline-flex items-center justify-center gap-2 rounded-[14px] border border-[#E2E8F0] bg-white px-5 py-2.5 text-sm font-semibold text-[#0F172A] shadow-sm transition-all duration-200 hover:border-indigo-300 hover:bg-indigo-50/50 hover:text-[#4F46E5] focus:outline-none focus:ring-2 focus:ring-[#6366F1] focus:ring-offset-2 disabled:opacity-50 disabled:pointer-events-none;
+  }
+
+  .btn-danger {
+    @apply inline-flex items-center justify-center gap-2 rounded-[14px] bg-rose-600 px-4 py-2 text-sm font-semibold text-white shadow-sm transition-all duration-200 hover:bg-rose-700 focus:outline-none focus:ring-2 focus:ring-rose-500 focus:ring-offset-2 disabled:opacity-50;
+  }
+
+  .card {
+    @apply rounded-[18px] border border-[#E2E8F0] bg-white shadow-soft;
+  }
+
+  .input-field {
+    @apply w-full rounded-[14px] border border-[#E2E8F0] bg-white px-3.5 py-2.5 text-sm text-[#0F172A] placeholder-[#94A3B8] transition-all focus:border-[#6366F1] focus:outline-none focus:ring-2 focus:ring-[#6366F1]/15;
+  }
+
+  .badge {
+    @apply inline-flex items-center gap-1 rounded-full px-2.5 py-0.5 text-xs font-semibold;
+  }
+}
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
+}
+
+/* Scoped Dark Analytics Studio Styling for Organizer Portal (Dashboard 1) */
+.organizer-dark .card {
+  background-color: #0d101b;
+  border-color: rgba(139, 92, 246, 0.24);
+  color: #f8fafc;
+  box-shadow: 0 8px 30px -12px rgba(139, 92, 246, 0.25);
+}
+
+.organizer-dark h1,
+.organizer-dark h2,
+.organizer-dark h3,
+.organizer-dark label {
+  color: #f8fafc;
+}
+
+.organizer-dark .text-\[\#0F172A\],
+.organizer-dark .text-slate-900 {
+  color: #f8fafc;
+}
+
+.organizer-dark .text-\[\#64748B\],
+.organizer-dark .text-slate-500,
+.organizer-dark .text-slate-600 {
+  color: #94a3b8;
+}
+
+.organizer-dark .bg-\[\#F8FAFC\],
+.organizer-dark .bg-slate-50,
+.organizer-dark .bg-white {
+  background-color: #131829;
+}
+
+.organizer-dark .border-\[\#E2E8F0\],
+.organizer-dark .border-slate-200,
+.organizer-dark .border-slate-100,
+.organizer-dark .divide-\[\#E2E8F0\] > :not([hidden]) ~ :not([hidden]) {
+  border-color: rgba(139, 92, 246, 0.16);
+}
+
+.organizer-dark .input-field {
+  background-color: #090b12;
+  border-color: rgba(139, 92, 246, 0.3);
+  color: #f8fafc;
+}
+
+.organizer-dark .btn-secondary {
+  background-color: #131829;
+  border-color: rgba(139, 92, 246, 0.3);
+  color: #e2e8f0;
+}
+
+.organizer-dark .btn-secondary:hover {
+  background-color: rgba(139, 92, 246, 0.2);
+  border-color: rgba(167, 139, 250, 0.6);
+  color: #ffffff;
+}
+
+/* Scoped Deep Navy + Magenta/Cyan Enterprise Styling for Admin Console (Dashboard 3) */
+.admin-dark .card {
+  background-color: #111c33;
+  border-color: rgba(56, 189, 248, 0.2);
+  color: #f8fafc;
+  box-shadow: 0 10px 30px -14px rgba(6, 182, 212, 0.22);
+}
+
+.admin-dark h1,
+.admin-dark h2,
+.admin-dark h3,
+.admin-dark label {
+  color: #f8fafc;
+}
+
+.admin-dark .text-\[\#0F172A\],
+.admin-dark .text-slate-900 {
+  color: #f8fafc;
+}
+
+.admin-dark .text-\[\#64748B\],
+.admin-dark .text-slate-500,
+.admin-dark .text-slate-600 {
+  color: #94a3b8;
+}
+
+.admin-dark .bg-\[\#F8FAFC\],
+.admin-dark .bg-slate-50,
+.admin-dark .bg-white {
+  background-color: #162442;
+}
+
+.admin-dark .border-\[\#E2E8F0\],
+.admin-dark .border-slate-200,
+.admin-dark .border-slate-100,
+.admin-dark .divide-\[\#E2E8F0\] > :not([hidden]) ~ :not([hidden]) {
+  border-color: rgba(56, 189, 248, 0.14);
+}
+
+.admin-dark .input-field {
+  background-color: #0b1221;
+  border-color: rgba(236, 72, 153, 0.3);
+  color: #f8fafc;
+}
+
+.admin-dark .btn-secondary {
+  background-color: #162442;
+  border-color: rgba(56, 189, 248, 0.28);
+  color: #e2e8f0;
+}
+
+.admin-dark .btn-secondary:hover {
+  background-color: rgba(236, 72, 153, 0.18);
+  border-color: rgba(236, 72, 153, 0.55);
+  color: #ffffff;
+}
+
